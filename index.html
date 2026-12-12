@@ -41,6 +41,12 @@
           </svg>
           <span>rTimer</span>
         </button>
+        <button class="project-nav__item" type="button" data-panel="rtracker">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 12h3l3-6 4 12 3-6h5" />
+          </svg>
+          <span>rTracker</span>
+        </button>
         <button class="project-nav__item" type="button" data-panel="roadmap">
           <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d="M5 6h14M5 12h14M5 18h14" />
@@ -60,7 +66,8 @@
             <p class="lede">
               rDevHQ is where Robert Gustavsson publishes apps, experiments, and tools built for
               practical workflows. Current projects include rRepoDocs for GitHub-backed Markdown
-              documentation and rTimer for focused simple and interval timers.
+              documentation, rTimer for simple and interval timers, and rTracker for Amiga-style music
+              production on macOS.
             </p>
             <div class="hero-actions">
               <a class="button button--primary" href="#rrepodocs" data-link-panel="rrepodocs">
@@ -99,13 +106,13 @@
                 <p>Calm countdowns, saved presets, and advanced interval flows for iOS and Android.</p>
               </div>
             </button>
-            <div class="project-card project-card--empty" aria-label="Future rDevHQ apps">
-              <div class="project-card__mark">+</div>
+            <button class="project-card project-card--button" type="button" data-link-panel="rtracker">
+              <img src="assets/rtracker-icon.svg" alt="" />
               <div>
-                <h3>Next app</h3>
-                <p>Future rDevHQ apps will appear here and open their own project pages.</p>
+                <h3>rTracker</h3>
+                <p>Compose, edit, and play classic Amiga MOD files on macOS.</p>
               </div>
-            </div>
+            </button>
           </div>
         </div>
       </section>
@@ -251,6 +258,42 @@
               <h3>Run</h3>
               <p>Follow a clear timer surface that keeps progress and primary actions visible.</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" data-panel-id="rtracker" aria-labelledby="rtracker-title">
+        <div class="product-layout">
+          <div class="product-copy">
+            <p class="eyebrow">macOS app</p>
+            <h1 id="rtracker-title">rTracker brings Amiga music tracking to macOS.</h1>
+            <p class="lede">
+              Compose, edit, and play classic MOD files in a native tracker inspired by
+              NoiseTracker and ProTracker. Start with four channels and the built-in demo
+              <em>Midnight Paula</em>.
+            </p>
+            <dl class="feature-list">
+              <div>
+                <dt>Classic MOD workflow</dt>
+                <dd>Edit patterns, samples, and tracker effects. Read and save MOD files with up to 16 channels.</dd>
+              </div>
+              <div>
+                <dt>Module library</dt>
+                <dd>Browse and play your collection, including OctaMED, FastTracker II, and Scream Tracker 3 modules.</dd>
+              </div>
+            </dl>
+            <div class="hero-actions product-actions">
+              <a class="button button--primary" href="https://github.com/rDevHQ/rtracker/releases/latest">
+                Download for macOS
+              </a>
+              <a class="button button--secondary" href="https://github.com/rDevHQ/rtracker">
+                View source on GitHub
+              </a>
+            </div>
+            <p>Requires macOS 14 or later and Apple Silicon.</p>
+          </div>
+          <div class="brand-card">
+            <img src="assets/rtracker-icon.svg" alt="rTracker app icon" />
           </div>
         </div>
       </section>
