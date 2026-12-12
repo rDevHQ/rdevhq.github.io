@@ -185,8 +185,7 @@ main {
 }
 
 .hero-copy,
-.product-copy,
-.content-narrow {
+.product-copy {
   max-width: 690px;
 }
 
@@ -332,8 +331,7 @@ h3 {
 }
 
 .project-card,
-.steps article,
-.roadmap-list div {
+.steps article {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: rgba(255, 255, 255, 0.78);
@@ -398,8 +396,7 @@ h3 {
 }
 
 .project-card p,
-.steps p,
-.roadmap-list span {
+.steps p {
   margin: 0;
   color: var(--muted);
   line-height: 1.5;
@@ -575,16 +572,6 @@ h3 {
   line-height: 1.55;
 }
 
-.content-narrow {
-  margin: 0 auto;
-  text-align: center;
-}
-
-.content-narrow .lede {
-  margin-right: auto;
-  margin-left: auto;
-}
-
 .steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -606,25 +593,6 @@ h3 {
   margin-bottom: 26px;
   color: var(--primary);
   font-weight: 820;
-}
-
-.roadmap-list {
-  display: grid;
-  gap: 12px;
-  margin-top: 34px;
-  text-align: left;
-}
-
-.roadmap-list div {
-  display: grid;
-  grid-template-columns: 0.62fr 1fr;
-  gap: 18px;
-  align-items: start;
-  padding: 18px 20px;
-}
-
-.roadmap-list strong {
-  color: var(--ink);
 }
 
 .site-footer {
@@ -705,11 +673,6 @@ h3 {
 
   .brand-card img {
     width: min(82%, 300px);
-  }
-
-  .roadmap-list div {
-    grid-template-columns: 1fr;
-    gap: 6px;
   }
 }
 
