@@ -10,7 +10,7 @@
     />
     <meta name="theme-color" content="#f7faff" />
     <link rel="icon" href="assets/rrepodocs-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=2" />
   </head>
   <body>
     <header class="site-header">
@@ -33,7 +33,7 @@
           </svg>
           <span>rRepoDocs</span>
         </button>
-        <button class="project-nav__item" type="button" data-panel="rtimer">
+        <button class="project-nav__item" type="button" data-panel="rtimer" hidden>
           <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d="M12 6v6l3.5 2" />
             <path d="M9 2h6" />
@@ -66,14 +66,14 @@
             <p class="lede">
               rDevHQ is where Robert Gustavsson publishes apps, experiments, and tools built for
               practical workflows. Current projects include rRepoDocs for GitHub-backed Markdown
-              documentation, rTimer for simple and interval timers, and rTracker for Amiga-style music
+              documentation and rTracker for Amiga-style music
               production on macOS.
             </p>
             <div class="hero-actions">
               <a class="button button--primary" href="#rrepodocs" data-link-panel="rrepodocs">
                 View rRepoDocs
               </a>
-              <a class="button button--secondary" href="#rtimer" data-link-panel="rtimer">
+              <a class="button button--secondary" href="#rtimer" data-link-panel="rtimer" hidden>
                 View rTimer
               </a>
               <a class="button button--secondary" href="https://github.com/rdevhq" rel="noreferrer">
@@ -99,7 +99,7 @@
                 <p>Markdown editing, previewing, history, and public snapshot sharing for GitHub repos.</p>
               </div>
             </button>
-            <button class="project-card project-card--button" type="button" data-link-panel="rtimer">
+            <button class="project-card project-card--button" type="button" data-link-panel="rtimer" hidden>
               <img src="assets/rtimer-icon.png" alt="" />
               <div>
                 <h3>rTimer</h3>
@@ -185,7 +185,7 @@
         </div>
       </section>
 
-      <section class="panel" data-panel-id="rtimer" aria-labelledby="rtimer-title">
+      <section class="panel" data-panel-id="rtimer" aria-labelledby="rtimer-title" hidden>
         <div class="product-layout">
           <div class="product-copy">
             <p class="eyebrow">Mobile app</p>
@@ -329,6 +329,6 @@
       <span>Independent apps by Robert Gustavsson.</span>
     </footer>
 
-    <script src="app.js?v=2"></script>
+    <script src="app.js?v=3"></script>
   </body>
 </html>

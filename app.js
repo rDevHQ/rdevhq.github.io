@@ -1,5 +1,5 @@
 const navItems = Array.from(document.querySelectorAll("[data-panel]"));
-const panels = Array.from(document.querySelectorAll(".panel"));
+const panels = Array.from(document.querySelectorAll(".panel:not([hidden])"));
 const panelLinks = Array.from(document.querySelectorAll("[data-link-panel]"));
 
 function getPanelId(panel) {
@@ -21,7 +21,7 @@ function showPanel(panelId, updateHash = true) {
     item.setAttribute("aria-current", isActive ? "page" : "false");
   });
 
-  if (updateHash || panelId !== normalizedPanelId) {
+  if (updateHash || panelId !== targetPanelId) {
     history.replaceState(null, "", `#${targetPanelId}`);
   }
 

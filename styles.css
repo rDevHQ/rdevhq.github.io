@@ -144,6 +144,10 @@ a {
   background: var(--primary);
 }
 
+[hidden] {
+  display: none !important;
+}
+
 main {
   width: min(1180px, calc(100% - 36px));
   margin: 0 auto;
@@ -324,7 +328,7 @@ h3 {
 }
 
 .project-strip--apps {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
 .project-card,
